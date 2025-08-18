@@ -1,0 +1,11 @@
+##########################################
+#             code ownership
+##########################################
+# DO NOT CHANGE ANYTHING ON CODEOWNERS FILE
+##########################################
+# The CODEOWNERS file is a special file that specifies individuals or teams that are responsible for code in a repository.
+# Each line in CODEOWNERS specifies a pattern for files and the GitHub usernames or team names of the owners for those files.
+# The owners will be requested for review when someone opens a pull request that modifies the owned files.
+
+# Ria, VesisInc has default ownership access to all files
+* @nikku02 @RIARATH @VesisInc @MayukhS1 @RupeshKudale @onkardoke121 @ekansh3196
